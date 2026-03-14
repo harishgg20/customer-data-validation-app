@@ -1,0 +1,9 @@
+{
+  "black_list": ["North Korea", "Iran", "Myanmar"],
+  "grey_list": [
+    "Syria", "Yemen", "Pakistan", "Nigeria", "South Africa", "Haiti",
+    "Philippines", "Vietnam", "Cameroon", "Ethiopia", "Kenya",
+    "Mozambique", "Tanzania", "Senegal", "South Sudan"
+  ],
+  "last_updated": "2024-10-15"
+}

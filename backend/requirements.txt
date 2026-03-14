@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+openpyxl
+xlrd
+firebase-admin
+anthropic
+rapidfuzz
+python-multipart
+slowapi
+python-dotenv

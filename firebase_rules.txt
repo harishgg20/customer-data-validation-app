@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /analyses/{jobId} {
+      allow read: true;
+      allow create: if true;
+      allow update: if false;
+      
+      match /customers/{customerId} {
+        allow read: true;
+        allow write: false;
+      }
+      match /errors/{errorId} {
+        allow read: true;
+        allow write: false;
+      }
+    }
+  }
+}
+
+// Storage Rules
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /uploads/{jobId}/{fileName} {
+      allow read, write: if true;
+    }
+    match /reports/{jobId}/{fileName} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
